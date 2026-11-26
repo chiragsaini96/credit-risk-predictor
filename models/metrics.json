@@ -1,0 +1,87 @@
+{
+  "dataset_name": "UCI Statlog German Credit Data",
+  "total_records": 1000,
+  "train_records": 800,
+  "test_records": 200,
+  "default_rate_pct": 30.0,
+  "best_model": "Logistic Regression",
+  "best_roc_auc": 81.54,
+  "best_accuracy": 75.0,
+  "model_results": {
+    "Logistic Regression": {
+      "accuracy": 75.0,
+      "precision": 55.95,
+      "recall": 78.33,
+      "f1_score": 65.28,
+      "roc_auc": 81.54,
+      "cv_roc_auc": 76.07
+    },
+    "Random Forest": {
+      "accuracy": 74.5,
+      "precision": 55.7,
+      "recall": 73.33,
+      "f1_score": 63.31,
+      "roc_auc": 79.82,
+      "cv_roc_auc": 78.6
+    },
+    "Gradient Boosting": {
+      "accuracy": 78.0,
+      "precision": 69.05,
+      "recall": 48.33,
+      "f1_score": 56.86,
+      "roc_auc": 78.17,
+      "cv_roc_auc": 77.46
+    }
+  },
+  "confusion_matrix": [
+    [
+      103,
+      37
+    ],
+    [
+      13,
+      47
+    ]
+  ],
+  "category_options": {
+    "checking_status": [
+      "0<=X<200",
+      "<0",
+      ">=200",
+      "no checking"
+    ],
+    "credit_history": [
+      "all paid",
+      "critical/other existing credit",
+      "delayed previously",
+      "existing paid",
+      "no credits/all paid"
+    ],
+    "purpose": [
+      "business",
+      "domestic appliance",
+      "education",
+      "furniture/equipment",
+      "new car",
+      "other",
+      "radio/tv",
+      "repairs",
+      "retraining",
+      "used car"
+    ],
+    "savings_status": [
+      "100<=X<500",
+      "500<=X<1000",
+      "<100",
+      ">=1000",
+      "no known savings"
+    ],
+    "employment": [
+      "1<=X<4",
+      "4<=X<7",
+      "<1",
+      ">=7",
+      "unemployed"
+    ]
+  }
+}
